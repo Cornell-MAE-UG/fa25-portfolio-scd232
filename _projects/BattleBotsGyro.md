@@ -17,7 +17,7 @@ For the MAE 3260 final group project, our team from Combat Robotics at Cornell a
 [Download the full report (PDF)](/fa25-portfolio-scd232/assets/images/battlebots-gyro/battlebots-gyro-report.pdf)
 
 <div class="pdf-container">
-  <iframe src="/fa25-portfolio-scd232/assets/images/battlebots-gyro/battlebots-gyro-report.pdf#view=FitH" title="BattleBots Gyro report"></iframe>
+  <iframe src="/fa25-portfolio-scd232/assets/images/battlebots-gyro/battlebots-gyro-report.pdf#navpanes=0&view=FitH" title="BattleBots Gyro report"></iframe>
 </div>
 
 <style>
